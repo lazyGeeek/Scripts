@@ -1,0 +1,13 @@
+{
+  "root": "~/analysis-work/case1",
+  "input": "~/analysis-work/case1/data",
+  "steps": ["all"],
+  "install": true,
+  "timeout": 600,
+  "verbose": false,
+  "color": true,
+  "options": {
+    "profile": { "csv": ["*.csv"], "json": ["*.json", "*.geojson"] },
+    "stats":   { "top": 5 }
+  }
+}
